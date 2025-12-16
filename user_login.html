@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mock Login API</title>
+</head>
+<body>
+<pre id="out"></pre>
+<script>
+  const json = {
+    code: 200,
+    success: true,
+    message: "Login successful",
+    data: {
+      token: "token_12345678",
+      user: { id: 1, name: "admin", role:"user", email: "admin@example.com" }
+    }
+  };
+
+  // show on page
+  document.getElementById("out").textContent = JSON.stringify(json, null, 2);
+
+  // if you want, you can also return JSON via fetch from frontend by fetching this page
+  // but best is Option A with .json files
+</script>
+</body>
+</html>
